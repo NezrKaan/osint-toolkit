@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 433 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 434 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 433](https://img.shields.io/badge/tools-433-blue.svg)](#tool-index-az)
+[![Tools: 434](https://img.shields.io/badge/tools-434-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -67,7 +67,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Start here** | [How to Use This Toolkit](#how-to-use-this-toolkit)<br>[Start From What You Have](#start-from-what-you-have)<br>[Tool Index A–Z](#tool-index-az) |
 | **Practice** | 🏁 [OSINT CTF Challenges and Walkthroughs](#osint-ctf-challenges-and-walkthroughs) |
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
-| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (23)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
+| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 433 tools</b></summary>
+<summary><b>Show all 434 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -175,7 +175,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **R** · [Radar Interference Tracker](#analysis-and-event-monitoring) · [RAMMB SLIDER](#imagery-viewers-and-archives) · [ransomware.live](#data-leaks-and-breach-intelligence) · [RAWGraphs](#charts-maps-and-timelines) · [Realtime Trains](#rail) · [recon-ng](#recon-and-automation) · [ReplayWeb.page](#capture-and-monitoring-tools) · [Resource Watch](#land-forests-and-emissions) · [Reverse Image Search Anywhere](#reverse-image-search) · [RIPEstat](#ip-asn-and-routing) · [Robin](#data-leaks-and-breach-intelligence) · [Robtex](#ip-asn-and-routing) · [RootAbout](#reverse-image-search) · [RuPEP](#sanctions-and-politically-exposed-persons)
 
-**S** · [SanctionsExplorer](#sanctions-and-politically-exposed-persons) · [satellites.pro](#imagery-viewers-and-archives) · [Search4Faces](#facial-recognition) · [Search by Image (Extension)](#reverse-image-search) · [SecurityTrails](#whois-dns-and-certificates) · [ShadeMap](#sun-moon-and-shadows) · [Shadow Finder](#sun-moon-and-shadows) · [ShadowMap](#sun-moon-and-shadows) · [Shazam](#speech-language-and-music-identification) · [Sherlock](#username-and-identity-search) · [Sherloq](#image-forensics-and-metadata) · [ShipFinder](#maritime-intelligence) · [ShipSpotting.com](#maritime-intelligence) · [Shodan](#internet-wide-device-search) · [Sightengine AI Image Detection](#ai-generated-and-synthetic-media-detection) · [SingleFile](#capture-and-monitoring-tools) · [SIPRI Arms Transfers Database](#weapons-and-munitions-identification) · [Skopenow](#monitoring-and-cross-platform-analysis) · [SkyFi](#commercial-imagery) · [Skylight](#maritime-intelligence) · [Snap Map](#location-based-platforms) · [Social Analyzer](#username-and-identity-search) · [Software Heritage Archive](#code-and-technical-search) · [Solscan](#block-explorers) · [Sonic Visualiser](#spectrogram-and-frequency-analysis) · [SoX (Sound eXchange)](#annotation-and-batch-processing) · [Species+](#wildlife-and-biodiversity) · [SpiderFoot](#recon-and-automation) · [Spleeter](#background-sound-isolation-and-enhancement) · [Strava Global Heatmap](#location-based-platforms) · [Subfinder](#recon-and-automation) · [SunCalc](#sun-moon-and-shadows) · [SunEarthTools](#sun-moon-and-shadows) · [SynthID check in Gemini](#ai-generated-and-synthetic-media-detection)
+**S** · [SanctionsExplorer](#sanctions-and-politically-exposed-persons) · [satellites.pro](#imagery-viewers-and-archives) · [Search4Faces](#facial-recognition) · [Search by Image (Extension)](#reverse-image-search) · [SecurityTrails](#whois-dns-and-certificates) · [ShadeMap](#sun-moon-and-shadows) · [Shadow Finder](#sun-moon-and-shadows) · [ShadowMap](#sun-moon-and-shadows) · [Shazam](#speech-language-and-music-identification) · [Sherlock](#username-and-identity-search) · [Sherloq](#image-forensics-and-metadata) · [ShipFinder](#maritime-intelligence) · [ShipSpotting.com](#maritime-intelligence) · [Shodan](#internet-wide-device-search) · [Sightengine AI Image Detection](#ai-generated-and-synthetic-media-detection) · [SingleFile](#capture-and-monitoring-tools) · [SIPRI Arms Transfers Database](#weapons-and-munitions-identification) · [Skopenow](#monitoring-and-cross-platform-analysis) · [SkyFi](#commercial-imagery) · [Skylight](#maritime-intelligence) · [Snap Map](#location-based-platforms) · [Social Analyzer](#username-and-identity-search) · [Software Heritage Archive](#code-and-technical-search) · [Solscan](#block-explorers) · [Sonic Visualiser](#spectrogram-and-frequency-analysis) · [SoX (Sound eXchange)](#annotation-and-batch-processing) · [Species+](#wildlife-and-biodiversity) · [SpiderFoot](#recon-and-automation) · [Spleeter](#background-sound-isolation-and-enhancement) · [Steam Tracker](#gaming-platforms) · [Strava Global Heatmap](#location-based-platforms) · [Subfinder](#recon-and-automation) · [SunCalc](#sun-moon-and-shadows) · [SunEarthTools](#sun-moon-and-shadows) · [SynthID check in Gemini](#ai-generated-and-synthetic-media-detection)
 
 **T** · [Tableau Public](#charts-maps-and-timelines) · [TED – Tenders Electronic Daily](#procurement-and-public-spending) · [Telegago](#telegram) · [Telegram Phone Number Checker](#telegram) · [Telemetr.io](#telegram) · [Telepathy](#telegram) · [Tencent Maps](#map-platforms) · [TGStat](#telegram) · [That'sThem](#email-phone-and-people-lookup) · [The Gazette (UK)](#charities-and-official-notices) · [theHarvester](#recon-and-automation) · [The Information Laundromat](#website-fingerprinting-and-connections) · [TikTok Ad Library](#advertising-transparency) · [Time and Date](#historical-weather) · [TimelineJS](#charts-maps-and-timelines) · [TinEye](#reverse-image-search) · [TowerBells.org](#background-event-cross-reference) · [Trace Labs OSINT VM](#investigation-environments) · [Trase](#land-forests-and-emissions) · [Tronscan](#block-explorers) · [TrueCaller](#email-phone-and-people-lookup) · [TruffleHog](#code-and-technical-search) · [Tsurugi Linux](#investigation-environments)
 
@@ -374,7 +374,7 @@ General and regional search engines, plus operator references. Run important sea
 
 Tools for searching, monitoring, and analyzing social media platforms.
 
-**Jump to:** [X (Twitter)](#x-twitter) · [Facebook and Instagram](#facebook-and-instagram) · [Bluesky and the Fediverse](#bluesky-and-the-fediverse) · [Reddit, YouTube and LinkedIn](#reddit-youtube-and-linkedin) · [Location-Based Platforms](#location-based-platforms) · [Advertising Transparency](#advertising-transparency) · [Monitoring and Cross-Platform Analysis](#monitoring-and-cross-platform-analysis)
+**Jump to:** [X (Twitter)](#x-twitter) · [Facebook and Instagram](#facebook-and-instagram) · [Bluesky and the Fediverse](#bluesky-and-the-fediverse) · [Reddit, YouTube and LinkedIn](#reddit-youtube-and-linkedin) · [Location-Based Platforms](#location-based-platforms) · [Gaming Platforms](#gaming-platforms) · [Advertising Transparency](#advertising-transparency) · [Monitoring and Cross-Platform Analysis](#monitoring-and-cross-platform-analysis)
 
 ### X (Twitter)
 
@@ -415,6 +415,12 @@ Tools for searching, monitoring, and analyzing social media platforms.
 |------|-------------|---------|
 | [Snap Map](https://values.snap.com/privacy/privacy-by-product/snap-map) | ⚠️ Snapchat's map of public geotagged Snaps worldwide: real-time crowd-sourced video and photo from events, protests, and breaking news. The web version (map.snapchat.com) was retired, so you now need the Snapchat app and an account. | 🟢 Free (app and account required) |
 | [Strava Global Heatmap](https://www.strava.com/heatmap) | Fitness platform with a global heatmap of exercise routes. Has revealed military bases, secret facilities, and personnel movement patterns. | 🟡 Freemium |
+
+### Gaming Platforms
+
+| Tool | Description | Pricing |
+|------|-------------|---------|
+| [Steam Tracker](https://github.com/NezrKaan/steam_tracker) | Estimates a Steam user's timezone from online hours, achievement unlock times and library "last played" times, with a confidence level and a cross-check against the profile country. Tracking a public profile over time adds a day-by-day activity timeline, name history, play while appearing offline and co-play between tracked profiles; a one-off report works for any public profile. Runs locally with a web UI and CLI. Made by the maintainer of this list. | 🟢 Free (Steam Web API key required) |
 
 ### Advertising Transparency
 
@@ -1330,11 +1336,11 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**433 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**434 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 343 — free to use, including free tiers |
+| 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 80 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
@@ -1342,6 +1348,12 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 ---
 
 ## Changelog
+
+### 30 November 2026
+
+**New tools**
+
+- Added Steam Tracker under [Gaming Platforms](#gaming-platforms), a new Social Media Intelligence sub-section. It is made by the maintainer of this list.
 
 ### 28 November 2026
 
