@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 434 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 434](https://img.shields.io/badge/tools-434-blue.svg)](#tool-index-az)
+[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -71,7 +71,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
-| **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
+| **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (39)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
 | **Workflow and tooling** | 📦 [Archiving and Preservation](#archiving-and-preservation) (14)<br>🧩 [Browser Extensions and Scrapers](#browser-extensions-and-scrapers) (8)<br>📊 [Data Analysis and Visualization](#data-analysis-and-visualization) (14)<br>📝 [Frameworks, Automation and Case Management](#frameworks-automation-and-case-management) (13)<br>🔤 [Translation and Language](#translation-and-language) (4)<br>📚 [Directories and Meta-Resources](#directories-and-meta-resources) (9) |
 | **Reference** | [Deprecated and Defunct Tools](#deprecated-and-defunct-tools)<br>[Tool Count by Pricing](#tool-count-by-pricing)<br>[Changelog](#changelog)<br>[Contributing](#contributing)<br>[Disclaimer](#disclaimer)<br>[License](#license) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 434 tools</b></summary>
+<summary><b>Show all 435 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -155,7 +155,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **H** · [Have I Been Pwned](#data-leaks-and-breach-intelligence) · [Hitta.se](#email-phone-and-people-lookup) · [Hive AI-Generated Content Detection](#ai-generated-and-synthetic-media-detection) · [Holehe](#email-phone-and-people-lookup) · [Host.io](#whois-dns-and-certificates) · [HUDOC](#legal-and-court-records) · [Hudson Rock (Free Tools)](#data-leaks-and-breach-intelligence) · [Hugin](#image-collections-and-panoramas) · [Hunchly](#capture-and-monitoring-tools) · [Hunter.io](#email-phone-and-people-lookup) · [Hurricane Electric BGP Toolkit](#ip-asn-and-routing)
 
-**I** · [ICANN Lookup](#whois-dns-and-certificates) · [ICIJ Offshore Leaks Database](#leaks-and-investigative-databases) · [IDCrawl](#username-and-identity-search) · [IMO GISIS](#maritime-intelligence) · [ImportGenius](#trade-and-supply-chains) · [ImportYeti](#trade-and-supply-chains) · [iNaturalist](#environmental-and-bioacoustic-sound-identification) · [Instagram Location Search](#facebook-and-instagram) · [Instaloader](#browser-extensions-and-scrapers) · [Instant Data Scraper](#browser-extensions-and-scrapers) · [Instant Username Search](#username-and-identity-search) · [Intelligence X](#data-leaks-and-breach-intelligence) · [IntelTechniques Tools](#directories-and-meta-resources) · [Interpol Red Notices](#legal-and-court-records) · [InVID / WeVerify Verification Plugin](#video-analysis-and-verification) · [IPinfo](#ip-asn-and-routing) · [ip.thc.org](#whois-dns-and-certificates) · [iTrace](#weapons-and-munitions-identification)
+**I** · [ICANN Lookup](#whois-dns-and-certificates) · [ICIJ Offshore Leaks Database](#leaks-and-investigative-databases) · [IDCrawl](#username-and-identity-search) · [IMO GISIS](#maritime-intelligence) · [ImportGenius](#trade-and-supply-chains) · [ImportYeti](#trade-and-supply-chains) · [iNaturalist](#environmental-and-bioacoustic-sound-identification) · [Instagram Location Search](#facebook-and-instagram) · [Instaloader](#browser-extensions-and-scrapers) · [Instant Data Scraper](#browser-extensions-and-scrapers) · [Instant Username Search](#username-and-identity-search) · [Intelligence X](#data-leaks-and-breach-intelligence) · [IntelTechniques Tools](#directories-and-meta-resources) · [Interpol Red Notices](#legal-and-court-records) · [InVID / WeVerify Verification Plugin](#video-analysis-and-verification) · [IPGeolocation.io MCP Server](#ip-asn-and-routing) · [IPinfo](#ip-asn-and-routing) · [ip.thc.org](#whois-dns-and-certificates) · [iTrace](#weapons-and-munitions-identification)
 
 **J** · [Justia](#legal-and-court-records)
 
@@ -993,6 +993,7 @@ Investigate websites, domains, hosting, certificates, routing, and internet-conn
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [IPinfo](https://ipinfo.io) | IP address lookups: geolocation, ASN, hosting and VPN detection, and the company behind the address. | 🟡 Freemium |
+| [IPGeolocation.io MCP Server](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) | Geolocate an IP from a sign-in log and check for VPN, proxy, Tor, bot, hosting and spam signals. Find the company behind the address, the network range and its ASN, and the contact for an abuse report. | 🟡 Freemium (free IP geolocation, basic ASN, time zone and currency data) |
 | [Geo Data Tool](https://www.geodatatool.com) | IP geolocation lookup and geographic data conversion utility. Map IP addresses to approximate physical locations. | 🟢 Free |
 | [Hurricane Electric BGP Toolkit](https://bgp.he.net) | Look up autonomous systems, IP prefixes and peering — who actually owns and announces an IP range. | 🟢 Free |
 | [RIPEstat](https://stat.ripe.net) | RIPE NCC's dashboard for any IP, prefix or ASN: registration, routing history, geolocation and abuse contacts. | 🟢 Free |
@@ -1336,13 +1337,13 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**434 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
 | 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
-| 🟡 Freemium | 80 — free tier with paid features, or access by application |
+| 🟡 Freemium | 81 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
 
 ---
