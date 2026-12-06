@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 434 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 434](https://img.shields.io/badge/tools-434-blue.svg)](#tool-index-az)
+[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -69,7 +69,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
 | **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
-| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
+| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (17)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
 | **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 434 tools</b></summary>
+<summary><b>Show all 435 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -159,7 +159,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **J** · [Justia](#legal-and-court-records)
 
-**K** · [Kakao Map](#map-platforms) · [KartaView](#street-level-and-crowdsourced-imagery) · [kepler.gl](#charts-maps-and-timelines) · [Kumu](#link-analysis-and-networks)
+**K** · [Kakao Map](#map-platforms) · [KartaView](#street-level-and-crowdsourced-imagery) · [Kausate](#company-registers-and-ownership) · [kepler.gl](#charts-maps-and-timelines) · [Kumu](#link-analysis-and-networks)
 
 **L** · [LeakIX](#internet-wide-device-search) · [Leak-Lookup](#data-leaks-and-breach-intelligence) · [Library of Leaks](#data-leaks-and-breach-intelligence) · [LightningMaps](#historical-weather) · [LinkedIn Post Timestamp Extractor](#reddit-youtube-and-linkedin) · [LittleSis](#company-registers-and-ownership) · [Liveuamap](#conflict-monitoring-and-documentation) · [LobbyFacts](#lobbying-and-political-finance) · [Locust Hub (FAO)](#wildlife-and-biodiversity) · [Logseq](#notes-and-case-management) · [LPR Maps](#road-and-vehicles) · [Lumen Database](#legal-and-court-records)
 
@@ -731,6 +731,7 @@ Investigate companies, beneficial ownership, trade relationships, and financial 
 | [OpenCorporates](https://opencorporates.com) | The world's largest open database of companies — 200M+ records from 140+ jurisdictions. Free search and basic company profiles; officers, filings and incorporation dates need a free account, and bulk/API access requires a subscription. | 🟡 Freemium |
 | [Companies House (UK)](https://find-and-update.company-information.service.gov.uk) | UK's official company register. Free filings, directors, ownership (PSC), and financial statements for all UK companies. Free public API. | 🟢 Free |
 | [GLEIF LEI Search](https://search.gleif.org) | Global Legal Entity Identifier database: a company's LEI record, registered address and — where reported — its direct and ultimate parent companies. | 🟢 Free |
+| [Kausate](https://kausate.com) | Real-time company data pulled directly from official company registers with global coverage: company search, register reports, directors, shareholders and beneficial owners, filed financials and original register documents, with an API and change monitoring. | 🔴 Paid |
 | [North Data](https://www.northdata.com) | European company information: beneficial ownership, financials, network graphs, and corporate hierarchies for EU companies. | 🟡 Freemium / 🔴 Paid |
 | [EU Business Registers (e-Justice)](https://e-justice.europa.eu/489/EN/business_registers__search_for_a_company_in_the_eu) | Access point for company registers across EU member states, with direct links to each country's official register. | 🟢 Free |
 | [EDGAR (SEC)](https://www.sec.gov/edgar) | US SEC database. All public company filings including annual reports, insider trading, and ownership disclosures. | 🟢 Free |
@@ -1336,14 +1337,14 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**434 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
 | 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 80 — free tier with paid features, or access by application |
-| 🔴 Paid | 33 — subscription or per-use payment |
+| 🔴 Paid | 34 — subscription or per-use payment |
 
 ---
 
