@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 434 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 434](https://img.shields.io/badge/tools-434-blue.svg)](#tool-index-az)
+[![Tools: 434](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -67,7 +67,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Start here** | [How to Use This Toolkit](#how-to-use-this-toolkit)<br>[Start From What You Have](#start-from-what-you-have)<br>[Tool Index A–Z](#tool-index-az) |
 | **Practice** | 🏁 [OSINT CTF Challenges and Walkthroughs](#osint-ctf-challenges-and-walkthroughs) |
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
-| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
+| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (25)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 434 tools</b></summary>
+<summary><b>Show all 435 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -149,7 +149,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **E** · [Earth Explorer (USGS)](#imagery-viewers-and-archives) · [Earth Online (ESA)](#imagery-viewers-and-archives) · [eBird](#wildlife-and-biodiversity) · [EDGAR Full-Text Search](#company-registers-and-ownership) · [EDGAR (SEC)](#company-registers-and-ownership) · [EIA International](#land-forests-and-emissions) · [ELAN](#annotation-and-batch-processing) · [ENF Fingerprinting Tool](#enf-electric-network-frequency-analysis) · [ENS App](#tracing-attribution-and-risk) · [Environmental Justice Atlas](#land-forests-and-emissions) · [EOSDA LandViewer](#imagery-viewers-and-archives) · [EOxCloudless (Sentinel-2 Cloudless)](#imagery-viewers-and-archives) · [Epieos](#email-phone-and-people-lookup) · [Equasis](#maritime-intelligence) · [Esri World Imagery Wayback](#imagery-viewers-and-archives) · [Etherscan](#block-explorers) · [EU Business Registers (e-Justice)](#company-registers-and-ownership) · [EU Financial Transparency System](#procurement-and-public-spending) · [Europe's Most Wanted](#legal-and-court-records) · [EU Sanctions Map](#sanctions-and-politically-exposed-persons) · [EU Transparency Register](#lobbying-and-political-finance) · [ExifTool](#image-forensics-and-metadata)
 
-**F** · [F4Map](#map-platforms) · [FAA Aircraft Registry](#aviation) · [FaceCheck.ID](#facial-recognition) · [Face Comparison by ToolPie](#facial-recognition) · [FARA eFile](#lobbying-and-political-finance) · [FEC Campaign Finance Data](#lobbying-and-political-finance) · [FediDB](#bluesky-and-the-fediverse) · [FFmpeg](#video-analysis-and-verification) · [ffprobe](#audio-metadata-and-file-forensics) · [Filmot](#reddit-youtube-and-linkedin) · [Find a Tender (UK)](#procurement-and-public-spending) · [Find Case Law (UK)](#legal-and-court-records) · [Flickr Map](#street-level-and-crowdsourced-imagery) · [FlightAware](#aviation) · [Flightradar24](#aviation) · [Flourish](#charts-maps-and-timelines) · [FOFA](#internet-wide-device-search) · [Forensically](#image-forensics-and-metadata) · [FotoForensics](#image-forensics-and-metadata) · [Freesound](#environmental-and-bioacoustic-sound-identification) · [Friture](#spectrogram-and-frequency-analysis)
+**F** · [F4Map](#map-platforms) · [FAA Aircraft Registry](#aviation) · [Facebook Without Account](#facebook-and-instagram) · [FaceCheck.ID](#facial-recognition) · [Face Comparison by ToolPie](#facial-recognition) · [FARA eFile](#lobbying-and-political-finance) · [FEC Campaign Finance Data](#lobbying-and-political-finance) · [FediDB](#bluesky-and-the-fediverse) · [FFmpeg](#video-analysis-and-verification) · [ffprobe](#audio-metadata-and-file-forensics) · [Filmot](#reddit-youtube-and-linkedin) · [Find a Tender (UK)](#procurement-and-public-spending) · [Find Case Law (UK)](#legal-and-court-records) · [Flickr Map](#street-level-and-crowdsourced-imagery) · [FlightAware](#aviation) · [Flightradar24](#aviation) · [Flourish](#charts-maps-and-timelines) · [FOFA](#internet-wide-device-search) · [Forensically](#image-forensics-and-metadata) · [FotoForensics](#image-forensics-and-metadata) · [Freesound](#environmental-and-bioacoustic-sound-identification) · [Friture](#spectrogram-and-frequency-analysis)
 
 **G** · [gallery-dl](#browser-extensions-and-scrapers) · [Gaode Maps (Amap)](#map-platforms) · [GeoConfirmed](#conflict-monitoring-and-documentation) · [Geo Data Tool](#ip-asn-and-routing) · [Geograph](#street-level-and-crowdsourced-imagery) · [GeoHints](#geolocation-aids) · [geo-sleuth](#geolocation-aids) · [Gephi](#link-analysis-and-networks) · [GH Archive](#code-and-technical-search) · [Ghost Archive](#public-web-archives) · [GHOST OSINT CRM](#notes-and-case-management) · [GHunt](#username-and-identity-search) · [GitFive](#code-and-technical-search) · [GitHub Code Search](#code-and-technical-search) · [Gitleaks](#code-and-technical-search) · [GLEIF LEI Search](#company-registers-and-ownership) · [Global Energy Monitor](#land-forests-and-emissions) · [Global Fishing Watch](#maritime-intelligence) · [Global Nature Watch (formerly Global Forest Watch)](#land-forests-and-emissions) · [GoFullPage](#capture-and-monitoring-tools) · [Google Admin Toolbox Messageheader](#email-phone-and-people-lookup) · [Google Ads Transparency Center](#advertising-transparency) · [Google Advanced Search](#search-engines-and-advanced-operators) · [Google Alerts](#search-engines-and-advanced-operators) · [Google Earth Engine](#analysis-and-event-monitoring) · [Google Earth Pro](#map-platforms) · [Google Earth Timelapse](#imagery-viewers-and-archives) · [Google Earth (web)](#map-platforms) · [Google Flood Hub](#analysis-and-event-monitoring) · [Google Hacking Database](#search-engines-and-advanced-operators) · [Google Lens](#reverse-image-search) · [Google Maps](#map-platforms) · [Google Translate](#translation-and-language) · [Google Trends](#search-engines-and-advanced-operators) · [GovMap](#map-platforms) · [GPSJam](#analysis-and-event-monitoring) · [GrayHatWarfare](#internet-wide-device-search) · [grep.app](#code-and-technical-search) · [GreyNoise](#threat-intelligence-and-reputation)
 
@@ -386,6 +386,7 @@ Tools for searching, monitoring, and analyzing social media platforms.
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [Facebook Without Account](https://facebookwithoutaccount.com/) | Free anonymous Facebook viewer for browsing public profiles, posts, photos, and reels, with video download support and no login required. | 🟢 Free |
 | [Who Posted What?](https://whopostedwhat.com) | Henk van Ess's keyword search launcher: enter one keyword and open date-filtered searches on 22 platforms, including Facebook, X, Bluesky, Threads, LinkedIn, TikTok and Telegram. Its Facebook section is the original keyword-by-date search for historical public posts; results depend on your login on each platform. | 🟡 Freemium (2 free searches a day) |
 | [Meta Content Library](https://transparency.meta.com/researchtools/meta-content-library) | Meta's official research API for public content across Facebook and Instagram. The sanctioned successor to CrowdTangle (which Meta shut down in 2024). Available to qualified researchers. | 🟢 Free (approved researchers) |
 | [Instagram Location Search](https://github.com/bellingcat/instagram-location-search) | ⚠️ Bellingcat CLI tool to find Instagram location IDs near given coordinates. Not updated since April 2024 and needs Instagram session cookies, so test it before relying on it. Note: the old follow-on `instagram-scraper` no longer exists, so it's now mainly a location-ID lead generator. | 🟢 Free / 🔵 Open Source |
@@ -1336,11 +1337,11 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**434 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 344 — free to use, including free tiers |
+| 🟢 Free | 345 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 80 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
