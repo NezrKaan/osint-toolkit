@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 434 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 434](https://img.shields.io/badge/tools-434-blue.svg)](#tool-index-az)
+[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -67,7 +67,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Start here** | [How to Use This Toolkit](#how-to-use-this-toolkit)<br>[Start From What You Have](#start-from-what-you-have)<br>[Tool Index A–Z](#tool-index-az) |
 | **Practice** | 🏁 [OSINT CTF Challenges and Walkthroughs](#osint-ctf-challenges-and-walkthroughs) |
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
-| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
+| **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (12)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (10)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 434 tools</b></summary>
+<summary><b>Show all 435 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -163,7 +163,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **L** · [LeakIX](#internet-wide-device-search) · [Leak-Lookup](#data-leaks-and-breach-intelligence) · [Library of Leaks](#data-leaks-and-breach-intelligence) · [LightningMaps](#historical-weather) · [LinkedIn Post Timestamp Extractor](#reddit-youtube-and-linkedin) · [LittleSis](#company-registers-and-ownership) · [Liveuamap](#conflict-monitoring-and-documentation) · [LobbyFacts](#lobbying-and-political-finance) · [Locust Hub (FAO)](#wildlife-and-biodiversity) · [Logseq](#notes-and-case-management) · [LPR Maps](#road-and-vehicles) · [Lumen Database](#legal-and-court-records)
 
-**M** · [Maigret](#username-and-identity-search) · [Maltego](#link-analysis-and-networks) · [MapBiomas](#land-forests-and-emissions) · [MapChecking](#geolocation-aids) · [Mapillary](#street-level-and-crowdsourced-imagery) · [MapSwitcher](#coordinates-and-map-utilities) · [Mapy.com](#map-platforms) · [MarineTraffic](#maritime-intelligence) · [MediaInfo](#audio-metadata-and-file-forensics) · [mempool.space](#block-explorers) · [Merlin Bird ID](#environmental-and-bioacoustic-sound-identification) · [Meta Ad Library](#advertising-transparency) · [Meta Content Library](#facebook-and-instagram) · [MetaSleuth](#tracing-attribution-and-risk) · [Meteostat](#historical-weather) · [Mitaka](#browser-extensions-and-scrapers) · [Mojeek](#search-engines-and-advanced-operators) · [MoonCalc](#sun-moon-and-shadows) · [MOT History](#road-and-vehicles) · [MW Geofind](#reddit-youtube-and-linkedin) · [MW Metadata (formerly YouTube Metadata)](#reddit-youtube-and-linkedin) · [MXToolbox](#email-phone-and-people-lookup) · [MyShipTracking](#maritime-intelligence)
+**M** · [Maigret](#username-and-identity-search) · [Maltego](#link-analysis-and-networks) · [MapBiomas](#land-forests-and-emissions) · [MapChecking](#geolocation-aids) · [Mapillary](#street-level-and-crowdsourced-imagery) · [MapSwitcher](#coordinates-and-map-utilities) · [Mapy.com](#map-platforms) · [MarineTraffic](#maritime-intelligence) · [MediaInfo](#audio-metadata-and-file-forensics) · [mempool.space](#block-explorers) · [Merlin Bird ID](#environmental-and-bioacoustic-sound-identification) · [Meta Ad Library](#advertising-transparency) · [Meta Content Library](#facebook-and-instagram) · [MetaSleuth](#tracing-attribution-and-risk) · [Meteostat](#historical-weather) · [Mitaka](#browser-extensions-and-scrapers) · [Mojeek](#search-engines-and-advanced-operators) · [MoonCalc](#sun-moon-and-shadows) · [MOT History](#road-and-vehicles) · [MW Geofind](#reddit-youtube-and-linkedin) · [MW Metadata (formerly YouTube Metadata)](#reddit-youtube-and-linkedin) · [MXToolbox](#email-phone-and-people-lookup) · [MyOSINT](#username-and-identity-search) · [MyShipTracking](#maritime-intelligence)
 
 **N** · [N2YO](#satellites-in-orbit) · [Namechk](#username-and-identity-search) · [Name Variant Search](#username-and-identity-search) · [NASA Earthdata Search](#imagery-viewers-and-archives) · [NASA FIRMS](#analysis-and-event-monitoring) · [NASA Worldview](#imagery-viewers-and-archives) · [Naver](#search-engines-and-advanced-operators) · [Naver Map](#map-platforms) · [navtex.net](#maritime-intelligence) · [Netcraft Site Report](#website-fingerprinting-and-connections) · [Netlas.io](#internet-wide-device-search) · [NHTSA VIN Decoder](#road-and-vehicles) · [NOAA Climate Data Online](#historical-weather) · [North Data](#company-registers-and-ownership)
 
@@ -491,6 +491,7 @@ Find accounts and digital footprints across platforms.
 |------|-------------|---------|
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Search for usernames across 400+ social networks simultaneously. The most popular OSINT username enumeration tool. | 🟢 Free / 🔵 Open Source |
 | [Maigret](https://github.com/soxoj/maigret) | Advanced username search across 5,900+ sites (a default run checks the 500 most popular; `-a` checks them all). A powerful Sherlock evolution with profile page parsing and identifier extraction. | 🟢 Free / 🔵 Open Source |
+| [MyOSINT](https://www.myosintapp.com/username-checker.html) | Browser username checker for auditing your own footprint. Guest Quick covers 100 public platforms and links to candidate profiles for source verification. | 🟡 Freemium |
 | [WhatsMyName](https://whatsmyname.app) | ⚠️ Username enumeration across 691 websites, built to keep false positives low; its site list also powers many other tools. The project stopped on 9 November 2026 and its repository is archived, so the final site list will slowly go stale. | 🟢 Free / 🔵 Open Source |
 | [Blackbird](https://github.com/p1ngul1n0/blackbird) | Fast username (and email) search across hundreds of sites, with metadata extraction and reporting. | 🟢 Free / 🔵 Open Source |
 | [Social Analyzer](https://github.com/qeeqbox/social-analyzer) | Finds a profile across 1,000+ sites and rates its confidence in each match. CLI or web interface. | 🟢 Free / 🔵 Open Source |
@@ -1336,13 +1337,13 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**434 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
 | 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
-| 🟡 Freemium | 80 — free tier with paid features, or access by application |
+| 🟡 Freemium | 81 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
 
 ---
