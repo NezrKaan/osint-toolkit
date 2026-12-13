@@ -1350,6 +1350,12 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Changelog
 
+### 13 December 2026
+
+**Community additions**
+
+- Added UserSearch to [Email, Phone and People Lookup](#email-phone-and-people-lookup) (thanks to [codeyfour](https://github.com/codeyfour) from the UserSearch team, #19). The list now has 435 tools.
+
 ### 30 November 2026
 
 **New tools**
