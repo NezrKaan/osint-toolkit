@@ -1341,7 +1341,7 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 345 — free to use, including free tiers |
+| 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 81 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
