@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 436 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
+[![Tools: 436](https://img.shields.io/badge/tools-436-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -71,7 +71,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
-| **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
+| **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (39)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
 | **Workflow and tooling** | 📦 [Archiving and Preservation](#archiving-and-preservation) (14)<br>🧩 [Browser Extensions and Scrapers](#browser-extensions-and-scrapers) (8)<br>📊 [Data Analysis and Visualization](#data-analysis-and-visualization) (14)<br>📝 [Frameworks, Automation and Case Management](#frameworks-automation-and-case-management) (13)<br>🔤 [Translation and Language](#translation-and-language) (4)<br>📚 [Directories and Meta-Resources](#directories-and-meta-resources) (9) |
 | **Reference** | [Deprecated and Defunct Tools](#deprecated-and-defunct-tools)<br>[Tool Count by Pricing](#tool-count-by-pricing)<br>[Changelog](#changelog)<br>[Contributing](#contributing)<br>[Disclaimer](#disclaimer)<br>[License](#license) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 435 tools</b></summary>
+<summary><b>Show all 436 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -165,7 +165,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **M** · [Maigret](#username-and-identity-search) · [Maltego](#link-analysis-and-networks) · [MapBiomas](#land-forests-and-emissions) · [MapChecking](#geolocation-aids) · [Mapillary](#street-level-and-crowdsourced-imagery) · [MapSwitcher](#coordinates-and-map-utilities) · [Mapy.com](#map-platforms) · [MarineTraffic](#maritime-intelligence) · [MediaInfo](#audio-metadata-and-file-forensics) · [mempool.space](#block-explorers) · [Merlin Bird ID](#environmental-and-bioacoustic-sound-identification) · [Meta Ad Library](#advertising-transparency) · [Meta Content Library](#facebook-and-instagram) · [MetaSleuth](#tracing-attribution-and-risk) · [Meteostat](#historical-weather) · [Mitaka](#browser-extensions-and-scrapers) · [Mojeek](#search-engines-and-advanced-operators) · [MoonCalc](#sun-moon-and-shadows) · [MOT History](#road-and-vehicles) · [MW Geofind](#reddit-youtube-and-linkedin) · [MW Metadata (formerly YouTube Metadata)](#reddit-youtube-and-linkedin) · [MXToolbox](#email-phone-and-people-lookup) · [MyShipTracking](#maritime-intelligence)
 
-**N** · [N2YO](#satellites-in-orbit) · [Namechk](#username-and-identity-search) · [Name Variant Search](#username-and-identity-search) · [NASA Earthdata Search](#imagery-viewers-and-archives) · [NASA FIRMS](#analysis-and-event-monitoring) · [NASA Worldview](#imagery-viewers-and-archives) · [Naver](#search-engines-and-advanced-operators) · [Naver Map](#map-platforms) · [navtex.net](#maritime-intelligence) · [Netcraft Site Report](#website-fingerprinting-and-connections) · [Netlas.io](#internet-wide-device-search) · [NHTSA VIN Decoder](#road-and-vehicles) · [NOAA Climate Data Online](#historical-weather) · [North Data](#company-registers-and-ownership)
+**N** · [N2YO](#satellites-in-orbit) · [Namechk](#username-and-identity-search) · [Name Variant Search](#username-and-identity-search) · [NASA Earthdata Search](#imagery-viewers-and-archives) · [NASA FIRMS](#analysis-and-event-monitoring) · [NASA Worldview](#imagery-viewers-and-archives) · [Naver](#search-engines-and-advanced-operators) · [Naver Map](#map-platforms) · [navtex.net](#maritime-intelligence) · [NetAPI](#whois-dns-and-certificates) · [Netcraft Site Report](#website-fingerprinting-and-connections) · [Netlas.io](#internet-wide-device-search) · [NHTSA VIN Decoder](#road-and-vehicles) · [NOAA Climate Data Online](#historical-weather) · [North Data](#company-registers-and-ownership)
 
 **O** · [Obsidian](#notes-and-case-management) · [OCCRP Aleph Pro](#leaks-and-investigative-databases) · [OFAC Sanctions List Search](#sanctions-and-politically-exposed-persons) · [Ogimet](#historical-weather) · [OKLink](#block-explorers) · [Onyphe](#internet-wide-device-search) · [OpenAerialMap](#imagery-viewers-and-archives) · [OpenCorporates](#company-registers-and-ownership) · [Open ENF](#enf-electric-network-frequency-analysis) · [Open Measures](#monitoring-and-cross-platform-analysis) · [Open Ownership](#company-registers-and-ownership) · [OpenRailwayMap](#rail) · [OpenRefine](#documents-and-data-wrangling) · [OpenSanctions](#sanctions-and-politically-exposed-persons) · [OpenSecrets](#lobbying-and-political-finance) · [OpenSky Network](#aviation) · [Open Source Munitions Portal](#weapons-and-munitions-identification) · [OpenStreetMap](#map-platforms) · [OpenStreetMap (via Overpass Turbo)](#geolocation-aids) · [Open Supply Hub](#trade-and-supply-chains) · [Opentender](#procurement-and-public-spending) · [OrbTrack](#satellites-in-orbit) · [Oryx](#weapons-and-munitions-identification) · [OSINT Framework](#directories-and-meta-resources) · [OSINT Industries](#email-phone-and-people-lookup) · [OSINT Navigator](#directories-and-meta-resources) · [OSoMeNet (formerly Hoaxy)](#monitoring-and-cross-platform-analysis) · [OWASP Amass](#recon-and-automation)
 
@@ -976,6 +976,7 @@ Investigate websites, domains, hosting, certificates, routing, and internet-conn
 | [Host.io](https://host.io) | Domain data including backlinks, redirects, co-hosted domains on the same IP and shared analytics IDs. | 🟡 Freemium |
 | [Punycoder](https://www.punycoder.com) | Convert domain names between Unicode and Punycode (xn--) to see what an internationalized domain really spells. Useful for checking suspected IDN homograph phishing domains, though it doesn't flag lookalike characters itself. | 🟢 Free |
 | [ip.thc.org](https://ip.thc.org/) | The Hacker's Choice's free reverse-DNS search over 5 billion+ domain records: list every domain on an IP or CIDR range, a domain's subdomains, or every domain aliased (CNAME) to a host. No account needed; curl-friendly API and bulk dumps. Records can be stale, so confirm current DNS. | 🟢 Free |
+| [NetAPI](https://netapi.com/datasets-all-domains/) | Daily datasets of all registered domains in 1,400+ TLDs, one CSV row per domain with nameservers, IP and its country, registrar, registration and expiry dates, plus daily files of the domains registered and deleted in the last 24 hours. Investigators use it to list every domain on a given IP, nameserver or registrar, or to watch new look-alike registrations day by day. | 🔴 Paid |
 
 ### Website Fingerprinting and Connections
 
@@ -1337,14 +1338,14 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**436 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
 | 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 81 — free tier with paid features, or access by application |
-| 🔴 Paid | 33 — subscription or per-use payment |
+| 🔴 Paid | 34 — subscription or per-use payment |
 
 ---
 
