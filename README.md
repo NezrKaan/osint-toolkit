@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 436 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
+[![Tools: 435](https://img.shields.io/badge/tools-436-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -73,7 +73,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
 | **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
-| **Workflow and tooling** | 📦 [Archiving and Preservation](#archiving-and-preservation) (14)<br>🧩 [Browser Extensions and Scrapers](#browser-extensions-and-scrapers) (8)<br>📊 [Data Analysis and Visualization](#data-analysis-and-visualization) (14)<br>📝 [Frameworks, Automation and Case Management](#frameworks-automation-and-case-management) (13)<br>🔤 [Translation and Language](#translation-and-language) (4)<br>📚 [Directories and Meta-Resources](#directories-and-meta-resources) (9) |
+| **Workflow and tooling** | 📦 [Archiving and Preservation](#archiving-and-preservation) (15)<br>🧩 [Browser Extensions and Scrapers](#browser-extensions-and-scrapers) (8)<br>📊 [Data Analysis and Visualization](#data-analysis-and-visualization) (14)<br>📝 [Frameworks, Automation and Case Management](#frameworks-automation-and-case-management) (13)<br>🔤 [Translation and Language](#translation-and-language) (4)<br>📚 [Directories and Meta-Resources](#directories-and-meta-resources) (9) |
 | **Reference** | [Deprecated and Defunct Tools](#deprecated-and-defunct-tools)<br>[Tool Count by Pricing](#tool-count-by-pricing)<br>[Changelog](#changelog)<br>[Contributing](#contributing)<br>[Disclaimer](#disclaimer)<br>[License](#license) |
 
 ---
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 435 tools</b></summary>
+<summary><b>Show all 436 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -143,7 +143,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **B** · [Baidu](#search-engines-and-advanced-operators) · [Baidu Image Search](#reverse-image-search) · [Baidu Maps](#map-platforms) · [BAILII](#legal-and-court-records) · [BBOT](#recon-and-automation) · [Bellingcat Damage Proxy Maps](#analysis-and-event-monitoring) · [Bellingcat Online Investigation Toolkit](#directories-and-meta-resources) · [Bellingcat OpenStreetMap Search](#geolocation-aids) · [Bellingcat Toolkit: China-related Resources](#directories-and-meta-resources) · [Bing](#search-engines-and-advanced-operators) · [Bing Maps](#map-platforms) · [Bing Visual Search](#reverse-image-search) · [BirdNET Analyzer](#environmental-and-bioacoustic-sound-identification) · [BirdNET Web Demo](#environmental-and-bioacoustic-sound-identification) · [Blackbird](#username-and-identity-search) · [Blender](#charts-maps-and-timelines) · [Blockchair](#block-explorers) · [Blockstream Explorer](#block-explorers) · [Brave Search](#search-engines-and-advanced-operators) · [Breadcrumbs](#tracing-attribution-and-risk) · [BSky Atlas (Jaz)](#bluesky-and-the-fediverse) · [BskyFollowFinder](#bluesky-and-the-fediverse) · [BuiltWith](#website-fingerprinting-and-connections) · [Bulletpicker](#weapons-and-munitions-identification)
 
-**C** · [CanLII](#legal-and-court-records) · [Carbon Mapper](#land-forests-and-emissions) · [Castrick Clues](#email-phone-and-people-lookup) · [CAT-UXO](#weapons-and-munitions-identification) · [CelesTrak](#satellites-in-orbit) · [Censys Platform](#internet-wide-device-search) · [Chainabuse](#tracing-attribution-and-risk) · [Chainalysis](#tracing-attribution-and-risk) · [Charity Commission Register](#charities-and-official-notices) · [Chronotrains](#rail) · [CITES Trade Database](#wildlife-and-biodiversity) · [ClearSky (Bluesky)](#bluesky-and-the-fediverse) · [Climate TRACE](#land-forests-and-emissions) · [Cobalt](#video-analysis-and-verification) · [Companies House (UK)](#company-registers-and-ownership) · [Content Credentials Verify](#ai-generated-and-synthetic-media-detection) · [Copernicus Browser](#imagery-viewers-and-archives) · [Copernicus Emergency Management Service](#analysis-and-event-monitoring) · [CourtListener / RECAP](#legal-and-court-records) · [Criminal IP](#internet-wide-device-search) · [crt.sh](#whois-dns-and-certificates) · [Crunchbase](#company-registers-and-ownership) · [CSI Linux](#investigation-environments)
+**C** · [CanLII](#legal-and-court-records) · [Carbon Mapper](#land-forests-and-emissions) · [Castrick Clues](#email-phone-and-people-lookup) · [CAT-UXO](#weapons-and-munitions-identification) · [CelesTrak](#satellites-in-orbit) · [Censys Platform](#internet-wide-device-search) · [Chainabuse](#tracing-attribution-and-risk) · [Chainalysis](#tracing-attribution-and-risk) · [Charity Commission Register](#charities-and-official-notices) · [Chronotrains](#rail) · [CITES Trade Database](#wildlife-and-biodiversity) · [ClearSky (Bluesky)](#bluesky-and-the-fediverse) · [Climate TRACE](#land-forests-and-emissions) · [Cobalt](#video-analysis-and-verification) · [Cotton](#capture-and-monitoring-tools) · [Companies House (UK)](#company-registers-and-ownership) · [Content Credentials Verify](#ai-generated-and-synthetic-media-detection) · [Copernicus Browser](#imagery-viewers-and-archives) · [Copernicus Emergency Management Service](#analysis-and-event-monitoring) · [CourtListener / RECAP](#legal-and-court-records) · [Criminal IP](#internet-wide-device-search) · [crt.sh](#whois-dns-and-certificates) · [Crunchbase](#company-registers-and-ownership) · [CSI Linux](#investigation-environments)
 
 **D** · [Datasette](#documents-and-data-wrangling) · [Datawrapper](#charts-maps-and-timelines) · [DeBank](#tracing-attribution-and-risk) · [DeepFake-o-Meter](#ai-generated-and-synthetic-media-detection) · [DeepL Translator](#translation-and-language) · [DeepStateMap](#conflict-monitoring-and-documentation) · [DeFlock](#road-and-vehicles) · [DeHashed](#data-leaks-and-breach-intelligence) · [Demucs](#background-sound-isolation-and-enhancement) · [Disboard](#discord) · [DiscordChatExporter](#browser-extensions-and-scrapers) · [discord.id](#discord) · [DiscordLeaks](#data-leaks-and-breach-intelligence) · [Distill.io](#capture-and-monitoring-tools) · [DNSDumpster](#whois-dns-and-certificates) · [DNSlytics](#whois-dns-and-certificates) · [DomainTools Whois](#whois-dns-and-certificates) · [draw.io](#link-analysis-and-networks) · [DVLA Vehicle Enquiry](#road-and-vehicles)
 
@@ -1171,6 +1171,7 @@ Capture and preserve web content before it disappears.
 | [Hunchly](https://www.hunchly.com) | Automated web-capture tool for investigators. Runs in the background while browsing, saving every page with timestamps and hashes for legal evidence. | 🔴 Paid (~$130/year) |
 | [Zotero](https://www.zotero.org) | Reference manager and page archiver. Save full snapshots with metadata; organize research with tags and collections. | 🟢 Free / 🔵 Open Source |
 | [Distill.io](https://distill.io) | Web page change monitoring. Get notified when specific parts of pages change — track profile updates, price changes, or content edits. | 🟡 Freemium |
+| [Cotton](https://www.heycotton.app/for/osint-researchers) | Whole pages kept as one picture, a page's words kept and compared when you return, changes shown word by word, and the trail of pages that led you to a find. | 🟡 Freemium |
 
 <sub>[⬆ Back to contents](#contents)</sub>
 
@@ -1337,13 +1338,13 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**436 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 344 — free to use, including free tiers |
+| 🟢 Free | 345 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
-| 🟡 Freemium | 81 — free tier with paid features, or access by application |
+| 🟡 Freemium | 82 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
 
 ---
