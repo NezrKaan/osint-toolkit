@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 436 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
+[![Tools: 436](https://img.shields.io/badge/tools-436-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -70,7 +70,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (11)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
 | **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
-| **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
+| **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (12) |
 | **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
 | **Workflow and tooling** | 📦 [Archiving and Preservation](#archiving-and-preservation) (14)<br>🧩 [Browser Extensions and Scrapers](#browser-extensions-and-scrapers) (8)<br>📊 [Data Analysis and Visualization](#data-analysis-and-visualization) (14)<br>📝 [Frameworks, Automation and Case Management](#frameworks-automation-and-case-management) (13)<br>🔤 [Translation and Language](#translation-and-language) (4)<br>📚 [Directories and Meta-Resources](#directories-and-meta-resources) (9) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 435 tools</b></summary>
+<summary><b>Show all 436 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -151,7 +151,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **F** · [F4Map](#map-platforms) · [FAA Aircraft Registry](#aviation) · [FaceCheck.ID](#facial-recognition) · [Face Comparison by ToolPie](#facial-recognition) · [FARA eFile](#lobbying-and-political-finance) · [FEC Campaign Finance Data](#lobbying-and-political-finance) · [FediDB](#bluesky-and-the-fediverse) · [FFmpeg](#video-analysis-and-verification) · [ffprobe](#audio-metadata-and-file-forensics) · [Filmot](#reddit-youtube-and-linkedin) · [Find a Tender (UK)](#procurement-and-public-spending) · [Find Case Law (UK)](#legal-and-court-records) · [Flickr Map](#street-level-and-crowdsourced-imagery) · [FlightAware](#aviation) · [Flightradar24](#aviation) · [Flourish](#charts-maps-and-timelines) · [FOFA](#internet-wide-device-search) · [Forensically](#image-forensics-and-metadata) · [FotoForensics](#image-forensics-and-metadata) · [Freesound](#environmental-and-bioacoustic-sound-identification) · [Friture](#spectrogram-and-frequency-analysis)
 
-**G** · [gallery-dl](#browser-extensions-and-scrapers) · [Gaode Maps (Amap)](#map-platforms) · [GeoConfirmed](#conflict-monitoring-and-documentation) · [Geo Data Tool](#ip-asn-and-routing) · [Geograph](#street-level-and-crowdsourced-imagery) · [GeoHints](#geolocation-aids) · [geo-sleuth](#geolocation-aids) · [Gephi](#link-analysis-and-networks) · [GH Archive](#code-and-technical-search) · [Ghost Archive](#public-web-archives) · [GHOST OSINT CRM](#notes-and-case-management) · [GHunt](#username-and-identity-search) · [GitFive](#code-and-technical-search) · [GitHub Code Search](#code-and-technical-search) · [Gitleaks](#code-and-technical-search) · [GLEIF LEI Search](#company-registers-and-ownership) · [Global Energy Monitor](#land-forests-and-emissions) · [Global Fishing Watch](#maritime-intelligence) · [Global Nature Watch (formerly Global Forest Watch)](#land-forests-and-emissions) · [GoFullPage](#capture-and-monitoring-tools) · [Google Admin Toolbox Messageheader](#email-phone-and-people-lookup) · [Google Ads Transparency Center](#advertising-transparency) · [Google Advanced Search](#search-engines-and-advanced-operators) · [Google Alerts](#search-engines-and-advanced-operators) · [Google Earth Engine](#analysis-and-event-monitoring) · [Google Earth Pro](#map-platforms) · [Google Earth Timelapse](#imagery-viewers-and-archives) · [Google Earth (web)](#map-platforms) · [Google Flood Hub](#analysis-and-event-monitoring) · [Google Hacking Database](#search-engines-and-advanced-operators) · [Google Lens](#reverse-image-search) · [Google Maps](#map-platforms) · [Google Translate](#translation-and-language) · [Google Trends](#search-engines-and-advanced-operators) · [GovMap](#map-platforms) · [GPSJam](#analysis-and-event-monitoring) · [GrayHatWarfare](#internet-wide-device-search) · [grep.app](#code-and-technical-search) · [GreyNoise](#threat-intelligence-and-reputation)
+**G** · [gallery-dl](#browser-extensions-and-scrapers) · [Gangway AIS](#maritime-intelligence) · [Gaode Maps (Amap)](#map-platforms) · [GeoConfirmed](#conflict-monitoring-and-documentation) · [Geo Data Tool](#ip-asn-and-routing) · [Geograph](#street-level-and-crowdsourced-imagery) · [GeoHints](#geolocation-aids) · [geo-sleuth](#geolocation-aids) · [Gephi](#link-analysis-and-networks) · [GH Archive](#code-and-technical-search) · [Ghost Archive](#public-web-archives) · [GHOST OSINT CRM](#notes-and-case-management) · [GHunt](#username-and-identity-search) · [GitFive](#code-and-technical-search) · [GitHub Code Search](#code-and-technical-search) · [Gitleaks](#code-and-technical-search) · [GLEIF LEI Search](#company-registers-and-ownership) · [Global Energy Monitor](#land-forests-and-emissions) · [Global Fishing Watch](#maritime-intelligence) · [Global Nature Watch (formerly Global Forest Watch)](#land-forests-and-emissions) · [GoFullPage](#capture-and-monitoring-tools) · [Google Admin Toolbox Messageheader](#email-phone-and-people-lookup) · [Google Ads Transparency Center](#advertising-transparency) · [Google Advanced Search](#search-engines-and-advanced-operators) · [Google Alerts](#search-engines-and-advanced-operators) · [Google Earth Engine](#analysis-and-event-monitoring) · [Google Earth Pro](#map-platforms) · [Google Earth Timelapse](#imagery-viewers-and-archives) · [Google Earth (web)](#map-platforms) · [Google Flood Hub](#analysis-and-event-monitoring) · [Google Hacking Database](#search-engines-and-advanced-operators) · [Google Lens](#reverse-image-search) · [Google Maps](#map-platforms) · [Google Translate](#translation-and-language) · [Google Trends](#search-engines-and-advanced-operators) · [GovMap](#map-platforms) · [GPSJam](#analysis-and-event-monitoring) · [GrayHatWarfare](#internet-wide-device-search) · [grep.app](#code-and-technical-search) · [GreyNoise](#threat-intelligence-and-reputation)
 
 **H** · [Have I Been Pwned](#data-leaks-and-breach-intelligence) · [Hitta.se](#email-phone-and-people-lookup) · [Hive AI-Generated Content Detection](#ai-generated-and-synthetic-media-detection) · [Holehe](#email-phone-and-people-lookup) · [Host.io](#whois-dns-and-certificates) · [HUDOC](#legal-and-court-records) · [Hudson Rock (Free Tools)](#data-leaks-and-breach-intelligence) · [Hugin](#image-collections-and-panoramas) · [Hunchly](#capture-and-monitoring-tools) · [Hunter.io](#email-phone-and-people-lookup) · [Hurricane Electric BGP Toolkit](#ip-asn-and-routing)
 
@@ -943,6 +943,7 @@ Track ships, monitor maritime activity, and investigate vessel movements and own
 | [VesselFinder](https://www.vesselfinder.com) | Real-time vessel tracking with AIS. Free tier offers good coverage. Port arrival/departure data and vessel details. | 🟡 Freemium |
 | [MyShipTracking](https://www.myshiptracking.com) | Free AIS vessel tracking with port calls and vessel details. | 🟢 Free |
 | [ShipFinder](https://shipfinder.co) | Simplified vessel tracking. Good for quick lookups of positions and basic voyage info. | 🟡 Freemium |
+| [Gangway AIS](https://gangwayais.com/) | Live AIS vessel chart that opens without an account. Vessel pages show last position heard, particulars and recent port calls; port pages show arrivals, departures and vessels at anchor. Incident pages replay the AIS record of recent collisions and groundings with a UTC timeline, useful for practising track analysis. A free account shows the last 24 hours on the chart, longer playback is paid. | 🟡 Freemium |
 | [Global Fishing Watch](https://globalfishingwatch.org/map/) | Visualize global fishing vessel activity. Detect illegal fishing, transshipment events, and fleet movements via AIS and VMS. | 🟢 Free |
 | [Skylight](https://www.skylight.global) | Ai2's maritime-awareness platform, using AIS and satellite imagery to flag dark vessels and suspected illegal fishing. Free for eligible government and NGO partners. | 🟢 Free (eligible partners) |
 | [Equasis](https://www.equasis.org) | Free maritime safety database. Ship inspection records, flag history, classification, and ownership data. Founded by France and the European Commission and funded by maritime administrations; its management unit sits at EMSA in Lisbon. | 🟢 Free (registration required) |
@@ -1337,13 +1338,13 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**436 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 344 — free to use, including free tiers |
+| 🟢 Free | 345 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
-| 🟡 Freemium | 81 — free tier with paid features, or access by application |
+| 🟡 Freemium | 82 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
 
 ---
