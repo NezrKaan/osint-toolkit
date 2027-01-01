@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 436 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
+[![Tools: 436](https://img.shields.io/badge/tools-436-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -69,7 +69,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
 | **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (11)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
-| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
+| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (16) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
 | **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 435 tools</b></summary>
+<summary><b>Show all 436 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -167,7 +167,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **N** · [N2YO](#satellites-in-orbit) · [Namechk](#username-and-identity-search) · [Name Variant Search](#username-and-identity-search) · [NASA Earthdata Search](#imagery-viewers-and-archives) · [NASA FIRMS](#analysis-and-event-monitoring) · [NASA Worldview](#imagery-viewers-and-archives) · [Naver](#search-engines-and-advanced-operators) · [Naver Map](#map-platforms) · [navtex.net](#maritime-intelligence) · [Netcraft Site Report](#website-fingerprinting-and-connections) · [Netlas.io](#internet-wide-device-search) · [NHTSA VIN Decoder](#road-and-vehicles) · [NOAA Climate Data Online](#historical-weather) · [North Data](#company-registers-and-ownership)
 
-**O** · [Obsidian](#notes-and-case-management) · [OCCRP Aleph Pro](#leaks-and-investigative-databases) · [OFAC Sanctions List Search](#sanctions-and-politically-exposed-persons) · [Ogimet](#historical-weather) · [OKLink](#block-explorers) · [Onyphe](#internet-wide-device-search) · [OpenAerialMap](#imagery-viewers-and-archives) · [OpenCorporates](#company-registers-and-ownership) · [Open ENF](#enf-electric-network-frequency-analysis) · [Open Measures](#monitoring-and-cross-platform-analysis) · [Open Ownership](#company-registers-and-ownership) · [OpenRailwayMap](#rail) · [OpenRefine](#documents-and-data-wrangling) · [OpenSanctions](#sanctions-and-politically-exposed-persons) · [OpenSecrets](#lobbying-and-political-finance) · [OpenSky Network](#aviation) · [Open Source Munitions Portal](#weapons-and-munitions-identification) · [OpenStreetMap](#map-platforms) · [OpenStreetMap (via Overpass Turbo)](#geolocation-aids) · [Open Supply Hub](#trade-and-supply-chains) · [Opentender](#procurement-and-public-spending) · [OrbTrack](#satellites-in-orbit) · [Oryx](#weapons-and-munitions-identification) · [OSINT Framework](#directories-and-meta-resources) · [OSINT Industries](#email-phone-and-people-lookup) · [OSINT Navigator](#directories-and-meta-resources) · [OSoMeNet (formerly Hoaxy)](#monitoring-and-cross-platform-analysis) · [OWASP Amass](#recon-and-automation)
+**O** · [Obsidian](#notes-and-case-management) · [OCCRP Aleph Pro](#leaks-and-investigative-databases) · [OFAC Sanctions List Search](#sanctions-and-politically-exposed-persons) · [Ogimet](#historical-weather) · [OKLink](#block-explorers) · [Onyphe](#internet-wide-device-search) · [OpenAerialMap](#imagery-viewers-and-archives) · [Open Blockchain AML](#tracing-attribution-and-risk) · [OpenCorporates](#company-registers-and-ownership) · [Open ENF](#enf-electric-network-frequency-analysis) · [Open Measures](#monitoring-and-cross-platform-analysis) · [Open Ownership](#company-registers-and-ownership) · [OpenRailwayMap](#rail) · [OpenRefine](#documents-and-data-wrangling) · [OpenSanctions](#sanctions-and-politically-exposed-persons) · [OpenSecrets](#lobbying-and-political-finance) · [OpenSky Network](#aviation) · [Open Source Munitions Portal](#weapons-and-munitions-identification) · [OpenStreetMap](#map-platforms) · [OpenStreetMap (via Overpass Turbo)](#geolocation-aids) · [Open Supply Hub](#trade-and-supply-chains) · [Opentender](#procurement-and-public-spending) · [OrbTrack](#satellites-in-orbit) · [Oryx](#weapons-and-munitions-identification) · [OSINT Framework](#directories-and-meta-resources) · [OSINT Industries](#email-phone-and-people-lookup) · [OSINT Navigator](#directories-and-meta-resources) · [OSoMeNet (formerly Hoaxy)](#monitoring-and-cross-platform-analysis) · [OWASP Amass](#recon-and-automation)
 
 **P** · [PACER](#legal-and-court-records) · [Papago](#translation-and-language) · [PeakFinder](#geolocation-aids) · [PeakVisor](#geolocation-aids) · [Perma.cc](#public-web-archives) · [PGC Coordinate Converter](#coordinates-and-map-utilities) · [PimEyes](#facial-recognition) · [Pinpoint](#documents-and-data-wrangling) · [PixPlot](#image-collections-and-panoramas) · [Planespotters.net](#aviation) · [Planet Labs](#commercial-imagery) · [Plonk It](#geolocation-aids) · [Pray Times](#sun-moon-and-shadows) · [ProPublica Nonprofit Explorer](#charities-and-official-notices) · [PublicWWW](#website-fingerprinting-and-connections) · [Punycoder](#whois-dns-and-certificates)
 
@@ -866,6 +866,7 @@ Investigate blockchain transactions, wallets, and crypto-related activity.
 | [Arkham Intelligence](https://intel.arkm.com) | Entity-labeled blockchain analytics. Maps wallet clusters to real-world people and organizations, with visual flow tracing. | 🟡 Freemium |
 | [Breadcrumbs](https://www.breadcrumbs.app) | Visual wallet and transaction flow-tracing tool aimed at investigators, with free tiers for basic tracing. | 🟡 Freemium |
 | [MetaSleuth](https://metasleuth.io) | BlockSec's visual fund-flow tracer for Ethereum and other major chains, with address labels. Free tier for basic graphs. | 🟡 Freemium |
+| [Open Blockchain AML](https://github.com/randomfish-svg/Open-Blockchain-AML) | Check a wallet and its direct counterparties against sanctions lists and known labels. Transfer history comes from external indexers, some of which require keys. | 🟢 Free / 🔵 Open Source |
 | [WalletExplorer](https://www.walletexplorer.com) | Bitcoin explorer that groups addresses into wallets using common-input heuristics and labels known exchanges and services. | 🟢 Free |
 | [DeBank](https://debank.com) | Portfolio and activity view of an EVM address across chains: tokens, DeFi positions, NFTs and transaction history. | 🟢 Free |
 | [ENS App](https://app.ens.domains) | Resolve Ethereum Name Service names (such as name.eth) to addresses and see the records an owner has published. | 🟢 Free |
@@ -1337,12 +1338,12 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**436 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
-| 🟢 Free | 344 — free to use, including free tiers |
-| 🔵 Open Source | 90 — source code is public |
+| 🟢 Free | 345 — free to use, including free tiers |
+| 🔵 Open Source | 91 — source code is public |
 | 🟡 Freemium | 81 — free tier with paid features, or access by application |
 | 🔴 Paid | 33 — subscription or per-use payment |
 
