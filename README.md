@@ -1,8 +1,8 @@
 # 🔍 OSINT Nexus — 400+ OSINT Tools for Investigations, Geolocation and CTFs
 
-> **A curated list of 435 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
+> **A curated list of 436 open source intelligence (OSINT) tools for investigators, journalists, researchers, security professionals and CTF players.** Find the right tool for a photo, video, audio clip, username, email address, domain, company, ship, aircraft or crypto wallet, sorted by what you have and what you need.
 
-[![Tools: 435](https://img.shields.io/badge/tools-435-blue.svg)](#tool-index-az)
+[![Tools: 436](https://img.shields.io/badge/tools-436-blue.svg)](#tool-index-az)
 [![Last commit](https://img.shields.io/github/last-commit/NezrKaan/osint-toolkit)](https://github.com/NezrKaan/osint-toolkit/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -69,7 +69,7 @@ Holding a specific clue — a photo, a username, a ship, a wallet address? Start
 | **Places and imagery** | 🗺️ [Maps and Geolocation](#maps-and-geolocation) (35)<br>🛰️ [Satellite Imagery and Earth Observation](#satellite-imagery-and-earth-observation) (26)<br>☀️ [Weather, Time and Shadow Analysis](#weather-time-and-shadow-analysis) (14) |
 | **Search, people and platforms** | 🔎 [Search Engines and Advanced Operators](#search-engines-and-advanced-operators) (10)<br>📱 [Social Media Intelligence](#social-media-intelligence) (24)<br>💬 [Messaging and Forums](#messaging-and-forums) (8)<br>👤 [Username and Identity Search](#username-and-identity-search) (11)<br>📧 [Email, Phone and People Lookup](#email-phone-and-people-lookup) (11)<br>🧑 [Facial Recognition](#facial-recognition) (4) |
 | **Media verification** | 🖼️ [Reverse Image Search and Image Forensics](#reverse-image-search-and-image-forensics) (14)<br>🤖 [AI-Generated and Synthetic Media Detection](#ai-generated-and-synthetic-media-detection) (6)<br>🎬 [Video Analysis and Verification](#video-analysis-and-verification) (6)<br>🎙️ [Audio Analysis and Acoustic OSINT](#audio-analysis-and-acoustic-osint) (23) |
-| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (14)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
+| **Organisations, money and law** | 🏢 [Corporate and Financial Intelligence](#corporate-and-financial-intelligence) (16)<br>🏛️ [Public Records, Procurement and Lobbying](#public-records-procurement-and-lobbying) (15)<br>🚫 [Sanctions and Politically Exposed Persons](#sanctions-and-politically-exposed-persons) (8)<br>⚖️ [Legal and Court Records](#legal-and-court-records) (10)<br>⛓️ [Cryptocurrency and Blockchain](#cryptocurrency-and-blockchain) (15) |
 | **Transport** | ✈️ [Transport Tracking](#transport-tracking) (23)<br>🚢 [Maritime Intelligence](#maritime-intelligence) (11) |
 | **Infrastructure and cyber** | 🌐 [Domains, IPs and Internet Infrastructure](#domains-ips-and-internet-infrastructure) (38)<br>🔓 [Data Leaks and Breach Intelligence](#data-leaks-and-breach-intelligence) (9)<br>💻 [Code and Technical Search](#code-and-technical-search) (7) |
 | **Conflict and environment** | 💣 [Conflict, Arms and Munitions](#conflict-arms-and-munitions) (14)<br>🌍 [Environmental and Wildlife Intelligence](#environmental-and-wildlife-intelligence) (16) |
@@ -135,7 +135,7 @@ Each tool entry follows this format:
 Every tool in this list, alphabetically. Each name links to the section where it appears.
 
 <details>
-<summary><b>Show all 435 tools</b></summary>
+<summary><b>Show all 436 tools</b></summary>
 
 **0–9** · [2GIS](#map-platforms) · [4CAT](#browser-extensions-and-scrapers) · [4plebs](#forums-and-imageboards)
 
@@ -147,7 +147,7 @@ Every tool in this list, alphabetically. Each name links to the section where it
 
 **D** · [Datasette](#documents-and-data-wrangling) · [Datawrapper](#charts-maps-and-timelines) · [DeBank](#tracing-attribution-and-risk) · [DeepFake-o-Meter](#ai-generated-and-synthetic-media-detection) · [DeepL Translator](#translation-and-language) · [DeepStateMap](#conflict-monitoring-and-documentation) · [DeFlock](#road-and-vehicles) · [DeHashed](#data-leaks-and-breach-intelligence) · [Demucs](#background-sound-isolation-and-enhancement) · [Disboard](#discord) · [DiscordChatExporter](#browser-extensions-and-scrapers) · [discord.id](#discord) · [DiscordLeaks](#data-leaks-and-breach-intelligence) · [Distill.io](#capture-and-monitoring-tools) · [DNSDumpster](#whois-dns-and-certificates) · [DNSlytics](#whois-dns-and-certificates) · [DomainTools Whois](#whois-dns-and-certificates) · [draw.io](#link-analysis-and-networks) · [DVLA Vehicle Enquiry](#road-and-vehicles)
 
-**E** · [Earth Explorer (USGS)](#imagery-viewers-and-archives) · [Earth Online (ESA)](#imagery-viewers-and-archives) · [eBird](#wildlife-and-biodiversity) · [EDGAR Full-Text Search](#company-registers-and-ownership) · [EDGAR (SEC)](#company-registers-and-ownership) · [EIA International](#land-forests-and-emissions) · [ELAN](#annotation-and-batch-processing) · [ENF Fingerprinting Tool](#enf-electric-network-frequency-analysis) · [ENS App](#tracing-attribution-and-risk) · [Environmental Justice Atlas](#land-forests-and-emissions) · [EOSDA LandViewer](#imagery-viewers-and-archives) · [EOxCloudless (Sentinel-2 Cloudless)](#imagery-viewers-and-archives) · [Epieos](#email-phone-and-people-lookup) · [Equasis](#maritime-intelligence) · [Esri World Imagery Wayback](#imagery-viewers-and-archives) · [Etherscan](#block-explorers) · [EU Business Registers (e-Justice)](#company-registers-and-ownership) · [EU Financial Transparency System](#procurement-and-public-spending) · [Europe's Most Wanted](#legal-and-court-records) · [EU Sanctions Map](#sanctions-and-politically-exposed-persons) · [EU Transparency Register](#lobbying-and-political-finance) · [ExifTool](#image-forensics-and-metadata)
+**E** · [Earth Explorer (USGS)](#imagery-viewers-and-archives) · [Earth Online (ESA)](#imagery-viewers-and-archives) · [eBird](#wildlife-and-biodiversity) · [EDGAR Full-Text Search](#company-registers-and-ownership) · [EDGAR (SEC)](#company-registers-and-ownership) · [EIA International](#land-forests-and-emissions) · [ELAN](#annotation-and-batch-processing) · [ENF Fingerprinting Tool](#enf-electric-network-frequency-analysis) · [ENS App](#tracing-attribution-and-risk) · [Environmental Justice Atlas](#land-forests-and-emissions) · [EOSDA LandViewer](#imagery-viewers-and-archives) · [EOxCloudless (Sentinel-2 Cloudless)](#imagery-viewers-and-archives) · [Epieos](#email-phone-and-people-lookup) · [Equasis](#maritime-intelligence) · [Esri World Imagery Wayback](#imagery-viewers-and-archives) · [Etherscan](#block-explorers) · [EU Business Registers (e-Justice)](#company-registers-and-ownership) · [EU Financial Transparency System](#procurement-and-public-spending) · [Europe's Most Wanted](#legal-and-court-records) · [EU Sanctions Map](#sanctions-and-politically-exposed-persons) · [EU TED Tender Change Monitor](#procurement-and-public-spending) · [EU Transparency Register](#lobbying-and-political-finance) · [ExifTool](#image-forensics-and-metadata)
 
 **F** · [F4Map](#map-platforms) · [FAA Aircraft Registry](#aviation) · [FaceCheck.ID](#facial-recognition) · [Face Comparison by ToolPie](#facial-recognition) · [FARA eFile](#lobbying-and-political-finance) · [FEC Campaign Finance Data](#lobbying-and-political-finance) · [FediDB](#bluesky-and-the-fediverse) · [FFmpeg](#video-analysis-and-verification) · [ffprobe](#audio-metadata-and-file-forensics) · [Filmot](#reddit-youtube-and-linkedin) · [Find a Tender (UK)](#procurement-and-public-spending) · [Find Case Law (UK)](#legal-and-court-records) · [Flickr Map](#street-level-and-crowdsourced-imagery) · [FlightAware](#aviation) · [Flightradar24](#aviation) · [Flourish](#charts-maps-and-timelines) · [FOFA](#internet-wide-device-search) · [Forensically](#image-forensics-and-metadata) · [FotoForensics](#image-forensics-and-metadata) · [Freesound](#environmental-and-bioacoustic-sound-identification) · [Friture](#spectrogram-and-frequency-analysis)
 
@@ -777,6 +777,7 @@ Follow public money and influence: procurement notices, government spending, lob
 | [EU Financial Transparency System](https://ec.europa.eu/budget/financial-transparency-system/) | European Commission database of who received money from the EU budget, how much, and for what — trace EU grants and contracts to companies and NGOs. | 🟢 Free |
 | [USAspending](https://www.usaspending.gov) | Official source for US federal spending: contracts, grants and loans searchable by recipient, agency and location. | 🟢 Free |
 | [Find a Tender (UK)](https://www.find-tender.service.gov.uk) | UK government service where public-sector buyers publish procurement notices and contract awards. | 🟢 Free |
+| [EU TED Tender Change Monitor](https://apify.com/hakuitachi/eu-ted-tender-change-monitor) | Finds EU public procurement notices through the official TED API by keyword, CPV code, and buyer country. Investigators can use scheduled runs to track changes to deadlines, values, corrigenda, and awards for a buyer or supplier. | 🔴 Paid |
 
 ### Lobbying and Political Finance
 
@@ -1337,14 +1338,14 @@ These tools were listed in earlier editions but are now defunct, unreliable, res
 
 ## Tool Count by Pricing
 
-**435 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
+**436 tools** in total. The counts below overlap, because many tools carry more than one pricing label (for example, free and open source).
 
 | Type | Tools |
 |------|-------|
 | 🟢 Free | 344 — free to use, including free tiers |
 | 🔵 Open Source | 90 — source code is public |
 | 🟡 Freemium | 81 — free tier with paid features, or access by application |
-| 🔴 Paid | 33 — subscription or per-use payment |
+| 🔴 Paid | 34 — subscription or per-use payment |
 
 ---
 
